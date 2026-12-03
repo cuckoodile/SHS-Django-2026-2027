@@ -1,5 +1,8 @@
 # Backend Development With Django (Python)
 
+# Capstone
+- [Capstone Details](https://github.com/cuckoodile/SHS-Django-2026-2027/tree/Capstone)
+  
 # Sessions
 - [0: Loops, Iterators, and Functions](https://github.com/cuckoodile/SHS-Django-2026-2027/tree/s_0)
 - [1: OOP](https://github.com/cuckoodile/SHS-Django-2026-2027/tree/s_1)
