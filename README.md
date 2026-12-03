@@ -1,7 +1,8 @@
 # Backend Development With Django (Python)
 
 # Sessions
-- 0: Loops, Iterators, and Functions
+- [0: Loops, Iterators, and Functions](https://github.com/cuckoodile/SHS-Django-2026-2027/tree/s_0)
+- [1: OOP]()
 
 # Activities
-- 0: ...
+- [0: Grade Book Analyzer (11/26/26)](https://github.com/cuckoodile/SHS-Django-2026-2027/blob/s_0/README.md)
