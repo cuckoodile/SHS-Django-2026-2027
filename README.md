@@ -3,6 +3,7 @@
 # Capstone
 
 - [Capstone Details](https://github.com/cuckoodile/SHS-Django-2026-2027/tree/Capstone)
+- [Capstone Spreadsheet](https://docs.google.com/spreadsheets/d/1YokXXrAH52xGSHbbKF6OXkRy4WhUyDfWPXIQusPeWDE/edit?usp=sharing)
   
 # Sessions
 
