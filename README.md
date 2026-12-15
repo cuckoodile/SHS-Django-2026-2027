@@ -25,6 +25,9 @@
 ## A.
 
 1. Proposal
+  - Finalize Documentations
+  - User Types and Roles
+  - Usage Flow (per user types)
 
 ## B.
 
